@@ -1,0 +1,18 @@
+[17-Dec-2026 11:01:23 Asia/Kolkata] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\xampp\htdocs\file\crm\config\database.php:11
+Stack trace:
+#0 C:\xampp\htdocs\file\crm\config\database.php(11): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\xampp\htdocs\file\crm\includes\bootstrap.php(45): Database::connection(Array)
+#2 C:\xampp\htdocs\file\crm\index.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
+[17-Dec-2026 11:19:04 Asia/Kolkata] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\xampp\htdocs\file\crm\config\database.php:11
+Stack trace:
+#0 C:\xampp\htdocs\file\crm\config\database.php(11): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\xampp\htdocs\file\crm\includes\bootstrap.php(43): Database::connection(Array)
+#2 C:\xampp\htdocs\file\crm\admin\roles.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
+[21-Dec-2026 11:36:58 Asia/Kolkata] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\xampp\htdocs\file\crm\config\database.php:11
+Stack trace:
+#0 C:\xampp\htdocs\file\crm\config\database.php(11): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\xampp\htdocs\file\crm\includes\bootstrap.php(43): Database::connection(Array)
+#2 C:\xampp\htdocs\file\crm\index.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
